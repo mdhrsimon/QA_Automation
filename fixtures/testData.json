@@ -1,0 +1,83 @@
+{
+  "validUser": {
+    "name": "Test User Daraz",
+    "phone": "9841000000",
+    "password": "Test@1234",
+    "newPassword": "NewTest@5678"
+  },
+  "invalidUser": {
+    "phone": "9841000000",
+    "password": "WrongPass999"
+  },
+  "sqlInjection": {
+    "phone": "' OR '1'='1'; --",
+    "password": "anything"
+  },
+  "duplicatePhone": "9841000000",
+  "search": {
+    "validKeyword": "iPhone 14",
+    "broadKeyword": "headphones",
+    "phonesKeyword": "phone",
+    "laptopBagKeyword": "laptop bag",
+    "samsungKeyword": "samsung phone"
+  },
+  "priceFilter": {
+    "min": "1000",
+    "max": "5000"
+  },
+  "brandFilter": "Samsung",
+  "categoryFilter": "Smartphones",
+  "product": {
+    "sampleUrl": "/products/",
+    "multiVariantKeyword": "t-shirt"
+  },
+  "cart": {
+    "singleItemKeyword": "pen",
+    "itemPrice": 500,
+    "quantity": {
+      "increase": 3,
+      "decrease": 1
+    }
+  },
+  "voucher": {
+    "valid": "DARAZ100",
+    "invalid": "EXPIREDCODE2020"
+  },
+  "checkout": {
+    "savedAddress": {
+      "city": "Kathmandu",
+      "region": "Bagmati",
+      "country": "Nepal"
+    },
+    "newAddress": {
+      "fullName": "Test User",
+      "phone": "9841000000",
+      "city": "Lalitpur",
+      "street": "Pulchowk Road",
+      "district": "Lalitpur"
+    },
+    "outsideValleyCity": "Pokhara"
+  },
+  "payment": {
+    "validCard": {
+      "number": "4111 1111 1111 1111",
+      "expiry": "12/26",
+      "cvv": "123",
+      "name": "Test User"
+    },
+    "expiredCard": {
+      "number": "4111 1111 1111 1111",
+      "expiry": "01/20",
+      "cvv": "123"
+    }
+  },
+  "review": {
+    "rating": 4,
+    "text": "Good product, fast delivery, would recommend."
+  },
+  "performance": {
+    "maxPageLoadMs": 3000,
+    "maxSearchMs": 2000,
+    "mobileViewport": { "width": 375, "height": 667 }
+  }
+}
